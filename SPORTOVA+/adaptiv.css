@@ -1,0 +1,226 @@
+@media screen and (max-width: 963px) {
+    .top-nav{
+        display: none;
+    }
+}
+/* Бургер-меню — иконка */
+.burger-icon {
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+/* Мобильная адаптация шапки */
+@media (max-width: 768px) {
+    .top-nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        background: rgb(4, 53, 143);
+        padding: 15px;
+        gap: 10px;
+        border-radius: 5px;
+        z-index: 999;
+    }
+
+    .top-nav a {
+        color: white;
+        font-size: 16px;
+    }
+
+    .top-nav.active {
+        display: flex;
+    }
+
+    .burger-icon {
+        display: block;
+    }
+
+    .contact {
+        display: none;
+    }
+}
+/* === Базовые стили из твоего CSS оставляем без изменений === */
+
+/* === Адаптивка === */
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 100%;
+        padding: 0 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .block-top {
+        margin-left: 0;
+        left: 0;
+        width: auto;
+        justify-content: center;
+        padding: 0 8px;
+    }
+
+    .super {
+        margin-left: 20px;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .soberi {
+        font-size: 32px;
+        bottom: 300px;
+        left: 20px;
+    }
+
+    .soberi-text {
+        font-size: 14px;
+        bottom: 270px;
+        left: 20px;
+    }
+
+    .soberi-btn {
+        font-size: 14px;
+        bottom: 240px;
+        left: 20px;
+        padding: 16px 28px;
+    }
+
+    .four-block {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .img-kachela,
+    .img-right {
+        width: 300px;
+        height: 180px;
+        margin: 10px auto;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+    .block1,
+    .block2,
+    .block3,
+    .block4 {
+        width: 100%;
+        max-width: 300px;
+        left: 0;
+        bottom: 0;
+        margin-bottom: 20px;
+    }
+
+    .block-roditel {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .three-h2 {
+        left: 20px;
+        bottom: 0;
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .product-grid,
+    .product-grid2 {
+        justify-content: center;
+    }
+}
+@media (max-width: 1102px){
+    .header-serch{
+        display: none
+    }
+}
+@media (max-width: 800px){
+    .auth-cart{
+        display: none;
+    }
+    .burger-icon{
+        display: flex;
+    }
+}
+.burger-icon{
+    color: black;
+    display: flex;
+    align-items: center;
+}
+@media (max-width: 800px){
+    .super{
+        display: none;
+    }
+    .block{
+        background: rgb(4, 53, 143);
+    }
+    .location{
+        display: none;
+    }
+    .block-top{
+        margin-left: 50px;
+    }
+    .two{
+        flex-wrap: wrap;
+    }
+    .four-block-left{
+        display: none;
+    }
+    .section-title{
+        display: none;
+    }
+    .card{
+        margin-top: 50px    ;
+    }
+    .section-title2{
+        display: none;
+    }
+    .product-grid2{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .about__photo{
+        display: none;
+    }
+    .about__list{
+        display: none;
+    }
+    .about__gallery{
+        margin-top: 100px;
+    }
+    .ten{
+        display: none;
+    }
+    .eleven-block-right-input{
+        width: 450px;
+        position: relative;
+        top: 110px;
+        left: -50px;
+        margin-left: -500px;
+    }
+    .eleven-block-left-h2{
+        font-size: 19px;
+        margin-bottom: 70px;
+        margin-left: -80px;
+    }
+    .eleven-block-left-text{
+        font-size: 19px;
+        position: relative;
+        top: -70px;
+        margin-left: -80px;
+    }
+    .eleven-block{
+        height: 300px;
+    }
+    .eleven-block-right-btn{
+        width: 460px;
+        position: relative;
+        top: 180px;
+        left: -10px;
+        margin-left: -500px;
+    }
+}

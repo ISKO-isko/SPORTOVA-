@@ -1,0 +1,8 @@
+<svg viewBox="0 0 114 114" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="114.000000" height="114.000000" fill="none">
+	<rect id="Horizontal bars" width="114.000000" height="114.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+	<rect id="Rectangle 38" width="45.000000" height="6.000000" x="60.000000" y="29.000000" fill="rgb(163,166,178)" />
+	<rect id="Rectangle 35" width="7.000000" height="111.000000" x="1.000000" y="1.000000" fill="rgb(71.1875,135.95,255)" />
+	<rect id="Rectangle 36" width="7.000000" height="111.000000" x="53.000000" y="1.000000" fill="rgb(71.1875,135.95,255)" />
+	<path id="Rectangle 37" d="M105 21L112.5 21L112.5 112L105 112L105 21Z" fill="rgb(240,71,22)" fill-rule="nonzero" />
+	<path id="Vector 10" d="M8.5 112.5L8.5 16.5L8.5 9.5L8.5 1.5L1.5 1.5L1.5 112.5L8.5 112.5ZM60.5 112.5L60.5 36.5L60.5 29.5L60.5 1.5L53.5 1.5L53.5 9.5L53.5 16.5L53.5 112.5L60.5 112.5ZM112.5 79.5L112.5 21.5L105.5 21.5L105.5 29.5L105.5 36.5L105.5 112.5L112.5 112.5L112.5 95.5M105.5 29.5L60.5 29.5M60.5 36.5L105.5 36.5M8.5 9.5L53.5 9.5M37 16.5L8.5 16.5M53.5 16.5L46.25 16.5M112.5 87.75L112.5 85.625" stroke="rgb(54,56,63)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+</svg>
